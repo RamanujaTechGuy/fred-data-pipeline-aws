@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"FRED data extraction complete\", \"series_processed\": [\"GDP\", \"CPI\", \"UNEMPLOYMENT\", \"FED_FUNDS_RATE\"], \"run_date\": \"2026-07-19\"}"}
